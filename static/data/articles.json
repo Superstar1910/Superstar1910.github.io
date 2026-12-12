@@ -2,6 +2,32 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "slug": "from-coffee-calculator-to-financial-infrastructure",
+      "title": "From Coffee Calculator to Financial Infrastructure",
+      "datePublished": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "dateModified": null,
+      "type": "Original research / editorial",
+      "platform": "Legesi.xyz",
+      "originalUrl": "https://legesi.xyz/writing/from-coffee-calculator-to-financial-infrastructure/",
+      "url": "/writing/from-coffee-calculator-to-financial-infrastructure/",
+      "summary": "The opportunity is a governed physical-and-financial ledger, not another market ticker.",
+      "native": true,
+      "research": {
+        "repository": "https://github.com/Superstar1910/coffee-pricing-engine",
+        "reviewStatus": "Conceptual roadmap; current illustrative MVP classification verified against repository README; no empirical numerical claims"
+      },
+      "workUrls": [
+        "/work/coffee-pricing-engine/"
+      ],
+      "tags": [
+        "Coffee",
+        "Agriculture",
+        "Research",
+        "Coffee Pricing Engine"
+      ]
+    },
+    {
       "slug": "why-the-farmgate-price-is-not-the-futures-price",
       "title": "Why the Farmgate Price Is Not the Futures Price",
       "datePublished": "2026-11-13",
